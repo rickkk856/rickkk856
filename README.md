@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261127" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261128" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>MIT Team Develops Generative AI Copilot for Structural Engineering Design</b><br/>
-    Researchers at MIT have introduced an interactive generative AI copilot aimed at transforming structural engineering design by integrating human domain expertise into algorithmic topology optimization. This development allows designers to refine complex structures efficiently without restarting computationally intensive simulations.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH7Js0XvGbQD0nlZilRBEnrVK_D73u4f7Fo8E2v-ZNODW592hLWD5dBMtvMxiN-iiOW3wnFul5MsePRKdkxyDSNsgHngjzk2URHAyO9me2rs0mzpCBYWRQRMKRIq2coa8UkcbsD0Fewgk6SQRoL-9ebgIAPka6o3oZqswL1IRafthmWIk=">CASRAI</a> · 2026-11-14 · via Google Gemini 2.5 Flash · updated 2026-11-27</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
+    <b>Palomma Secures $14M for AI-Driven Real Estate Fintech in Latin America</b><br/>
+    Palomma, a financial services platform leveraging artificial intelligence for the real estate sector, raised $14 million in a funding round led by Mexican fund Cometa. The capital will be used to expand operations in Colombia, strengthen products like lease guarantees, and support international growth in Latin America&#x27;s substantial real estate market.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21Vc0feWYIvvRpV9KnQhPSO9sOYgUz1gjXY-63wGM01W5pQisok17jz_PWjo1sex_pvlg-jXo7mSQj3UdXgzWmalSm2adjrj169vx6EeXwUHAzz5dLEDitW6eS9YLy6ksraX2gUG5lyC837QeBlIZW4d1vt0Hl0aSXT7P0uHwvNMPSAANU60eUasnJgpnoEzEfYFKoIGrBeVwSf9t8KKeOQ==">proptechconnect.com</a> · 2026-11-11 · via Google Gemini 2.5 Flash · updated 2026-11-28</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261127" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261128" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
