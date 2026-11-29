@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261128" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261129" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>Palomma Secures $14M for AI-Driven Real Estate Fintech in Latin America</b><br/>
-    Palomma, a financial services platform leveraging artificial intelligence for the real estate sector, raised $14 million in a funding round led by Mexican fund Cometa. The capital will be used to expand operations in Colombia, strengthen products like lease guarantees, and support international growth in Latin America&#x27;s substantial real estate market.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21Vc0feWYIvvRpV9KnQhPSO9sOYgUz1gjXY-63wGM01W5pQisok17jz_PWjo1sex_pvlg-jXo7mSQj3UdXgzWmalSm2adjrj169vx6EeXwUHAzz5dLEDitW6eS9YLy6ksraX2gUG5lyC837QeBlIZW4d1vt0Hl0aSXT7P0uHwvNMPSAANU60eUasnJgpnoEzEfYFKoIGrBeVwSf9t8KKeOQ==">proptechconnect.com</a> · 2026-11-11 · via Google Gemini 2.5 Flash · updated 2026-11-28</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>AI Underwriting Revolutionizes Commercial Real Estate Document Processing</b><br/>
+    Artificial intelligence is transforming commercial real estate underwriting by automating financial modeling, data extraction, and scenario building, significantly reducing processing times from days to minutes. This advancement enables faster evaluations and more informed investment decisions, with examples like KeyBank Real Estate Capital cutting financial model preparation time by 40%.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS1_17JnIBn3GrAMK49kQtJZPgwxbueRFLHuEAkLLdB9J7LEN6olY2nVJ0kt1YfOS6H5BRzHVcukRoePo4dvFGob17uTY94-kmcuFksCHi95O9nlGqp1F5xWF-IeTjtmdJ_jUWkA5d_71wYEOVISdNs_3D2P_XETZ1yxmPJV5KYveBJegA9RxxunXYF9y8l2Cwc4xSnJXPr6IXlkVQTlgC2jdbdHo=">Smart Capital Center</a> · 2026-11-20 · via Google Gemini 2.5 Flash · updated 2026-11-29</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261128" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261129" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
