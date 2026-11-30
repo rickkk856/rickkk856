@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261129" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261130" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
-    <b>AI Underwriting Revolutionizes Commercial Real Estate Document Processing</b><br/>
-    Artificial intelligence is transforming commercial real estate underwriting by automating financial modeling, data extraction, and scenario building, significantly reducing processing times from days to minutes. This advancement enables faster evaluations and more informed investment decisions, with examples like KeyBank Real Estate Capital cutting financial model preparation time by 40%.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS1_17JnIBn3GrAMK49kQtJZPgwxbueRFLHuEAkLLdB9J7LEN6olY2nVJ0kt1YfOS6H5BRzHVcukRoePo4dvFGob17uTY94-kmcuFksCHi95O9nlGqp1F5xWF-IeTjtmdJ_jUWkA5d_71wYEOVISdNs_3D2P_XETZ1yxmPJV5KYveBJegA9RxxunXYF9y8l2Cwc4xSnJXPr6IXlkVQTlgC2jdbdHo=">Smart Capital Center</a> · 2026-11-20 · via Google Gemini 2.5 Flash · updated 2026-11-29</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
+    <b>MIT Researchers Develop AI Copilot for Structural Engineering Design, Enhancing Manufacturability</b><br/>
+    Researchers at MIT have introduced an interactive generative AI copilot for structural engineering design that integrates human expertise with algorithmic topology optimization. This system significantly boosts buckling load capacity by 39% and ensures practical manufacturability, allowing designers to refine structures without restarting computationally intensive simulations.<br/><br/>
+    <sub>Source: <a href="https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113">MIT News</a> · 2026-11-13 · via Google Gemini 2.5 Flash · updated 2026-11-30</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261129" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261130" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
