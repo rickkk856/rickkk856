@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261130" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261202" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>MIT Researchers Develop AI Copilot for Structural Engineering Design, Enhancing Manufacturability</b><br/>
-    Researchers at MIT have introduced an interactive generative AI copilot for structural engineering design that integrates human expertise with algorithmic topology optimization. This system significantly boosts buckling load capacity by 39% and ensures practical manufacturability, allowing designers to refine structures without restarting computationally intensive simulations.<br/><br/>
-    <sub>Source: <a href="https://news.mit.edu/2026/new-ai-copilot-helps-engineers-design-better-structures-1113">MIT News</a> · 2026-11-13 · via Google Gemini 2.5 Flash · updated 2026-11-30</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>GenAI Poised to Unlock $110B-$180B Value in Real Estate</b><br/>
+    McKinsey estimates generative AI could unlock $110 billion to $180 billion in value for the real estate sector by transforming workflows and enabling data-driven strategies. Organizations redesigning processes before adopting AI tools are more likely to achieve significant financial returns.<br/><br/>
+    <sub>Source: <a href="https://renx.ca/the-foundation-decides-everything-an-ai-strategy-for-real-estate/">RENX</a> · 2026-12-01 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-02</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261130" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261202" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
