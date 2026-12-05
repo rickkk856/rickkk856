@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261204" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261205" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · GENERATIVE AI</sub><br/><br/>
-    <b>Generative AI keeps reshaping architecture and real estate</b><br/>
-    From automated valuation to generative design, AI is moving from pilots to production.<br/><br/>
-    <sub>via Static fallback · last good run 2026-12-04</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>Realtor.com Expands AI Assistant to Real Estate Agents</b><br/>
+    Realtor.com launched RealAssist AI for agents on October 6, 2026, providing features like daily client digests and agent-approved actions to enhance workflows. This expansion follows its earlier rollout for buyers, integrating AI more deeply into property search and agent support.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Qu0yLWg7F22F_yjQHWeQP9IDTJJ8y2nT_zkjnbvnYL-fOKmtHQiFEayRolUQquz3-wh1g26UkFz4xiPQHkUclQvQ0OEds4uruR-2NM6FO_WWVl9J5JynYdnTMAP3l9L-M9wezZMj64pGVuS5EWfYi1gCazZWX8emNsQ=">kawnium</a> · 2026-10-06 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-05</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261204" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261205" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
