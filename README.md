@@ -10,9 +10,9 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <table width="100%">
   <tr><td>
     <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
-    <b>GenAI Adoption to Boost Real Estate Sales &amp; Timelines</b><br/>
-    A June 2026 CREDAI-EY report estimates Generative AI could boost Indian real estate sales velocity by 30-50%, cut land-to-launch by 20-30%, and optimize project costs. Comprehensive GenAI adoption may also slash deal evaluation time by about 50%.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVUtEvZ4LVlHDe20KXqDn2ksWaYCJOY_Vq2THFlnWkwfVDpUP-LrWyEOjnoQJpIyg50w0URSbiQqlAJf1N9GWxLENGnBml5o32l0NFWx0UFikFFfHt3-68OtHnGyjXjFsTy1hQKM3leV1dRhzqgqdRhpm15wEJMuJIH6XACubUYYH_CBBHZD8003roy0J6gjcxCqmj5OjRCgqcqv3HGJhPp1KNjmadaSYiyTmPP47OO2WCdH6B">outlookmoney.com</a> · 2026-11-23 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-08</sub>
+    <b>Generative AI-assisted valuations less consistent than manual, study shows</b><br/>
+    A 2026 study of 22 senior valuation students found manual property appraisals were more consistent than those aided by ChatGPT, Grok, DeepSeek or Gemini, with AI-assisted estimates showing higher absolute deviation.<br/><br/>
+    <sub>Source: <a href="https://doi.org/10.21837/pm.v24i45.2419">Planning Malaysia</a> · 2026-11-27 · via OpenRouter (nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) · updated 2026-12-08</sub>
   </td></tr>
 </table>
 <br/>
