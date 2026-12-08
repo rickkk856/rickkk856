@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261206" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261208" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>ArchitAI Launches Browser-Based Generative AI BIM Modeler for Houses</b><br/>
-    ArchitAI Design, launched November 27, 2026, lets users describe a house in plain words to generate a full BIM model, floor plans, drawing sheets, and photorealistic renderings in the browser as part of ArchitAI Pro.<br/><br/>
-    <sub>Source: <a href="https://architai.com/blog/introducing-architai-design">ArchitAI</a> · 2026-11-27 · via OpenRouter (nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) · updated 2026-12-06</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>GenAI Adoption to Boost Real Estate Sales &amp; Timelines</b><br/>
+    A June 2026 CREDAI-EY report estimates Generative AI could boost Indian real estate sales velocity by 30-50%, cut land-to-launch by 20-30%, and optimize project costs. Comprehensive GenAI adoption may also slash deal evaluation time by about 50%.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVUtEvZ4LVlHDe20KXqDn2ksWaYCJOY_Vq2THFlnWkwfVDpUP-LrWyEOjnoQJpIyg50w0URSbiQqlAJf1N9GWxLENGnBml5o32l0NFWx0UFikFFfHt3-68OtHnGyjXjFsTy1hQKM3leV1dRhzqgqdRhpm15wEJMuJIH6XACubUYYH_CBBHZD8003roy0J6gjcxCqmj5OjRCgqcqv3HGJhPp1KNjmadaSYiyTmPP47OO2WCdH6B">outlookmoney.com</a> · 2026-11-23 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-08</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261206" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261208" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
