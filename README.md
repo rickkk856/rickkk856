@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261210" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261211" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>Brazil&#x27;s QI Tech Secures $34.8M for AI in Credit Analysis &amp; Tokenization</b><br/>
-    Brazilian fintech QI Tech has received $34.8 million in debt financing from BNDES to expand its use of artificial intelligence in credit analysis and fraud prevention. The funds will also support asset tokenization and new R&amp;D hires, aiming to accelerate product development and automation across its platform.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpGJhQwX5fqKYUvmjvUuihbT64VgR7giWhr1VRw7AFWrSkH1mEbd8jxzEql071dz9kGD7geLCApd9aP2Gs_w3tqCdibDSL0K40zWjJMLPbPwVBBvL-PtLRzm28owYTFY8E6d28-AKA6wxHChlBC87pLYcFJxjq-1Pb7DS-8Vl_N5qUd24TjsnJgUdfsg_x8CEx-FgquIOQuvXqcS39uFbJNA==">dealroom.co</a> · 2026-12-08 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-10</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>Valcre Launches AI Appraisal Report Review for Bank Lenders</b><br/>
+    Valcre Report Review pre-fills lender checklists, recalculates math and drafts review memos for 100-300 page commercial appraisals, freeing reviewers for judgment calls in underwriting.<br/><br/>
+    <sub>Source: <a href="https://www.valcre.com/press/valcre-launches-report-review-giving-bank-and-lender-review-teams-a-head-start-on-every-commercial-appraisal/">Valcre</a> · 2026-12-08 · via OpenRouter (meta/muse-ember-1.1:free) · updated 2026-12-11</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261210" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261211" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
