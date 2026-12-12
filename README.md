@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261211" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261212" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
-    <b>Valcre Launches AI Appraisal Report Review for Bank Lenders</b><br/>
-    Valcre Report Review pre-fills lender checklists, recalculates math and drafts review memos for 100-300 page commercial appraisals, freeing reviewers for judgment calls in underwriting.<br/><br/>
-    <sub>Source: <a href="https://www.valcre.com/press/valcre-launches-report-review-giving-bank-and-lender-review-teams-a-head-start-on-every-commercial-appraisal/">Valcre</a> · 2026-12-08 · via OpenRouter (meta/muse-ember-1.1:free) · updated 2026-12-11</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
+    <b>Chaos Acquires Generative Design Firm Finch</b><br/>
+    Visualization specialist Chaos has acquired Finch, a Swedish developer of AI-powered generative building design software. This strategic move expands Chaos into early architectural design, with plans to integrate Finch&#x27;s technology into its Enscape real-time rendering software by Q2 2027.<br/><br/>
+    <sub>Source: <a href="https://aecmag.com/company-news/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/">AEC Magazine</a> · 2026-12-09 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-12</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261211" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261212" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
