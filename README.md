@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261212" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261213" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>Chaos Acquires Generative Design Firm Finch</b><br/>
-    Visualization specialist Chaos has acquired Finch, a Swedish developer of AI-powered generative building design software. This strategic move expands Chaos into early architectural design, with plans to integrate Finch&#x27;s technology into its Enscape real-time rendering software by Q2 2027.<br/><br/>
-    <sub>Source: <a href="https://aecmag.com/company-news/chaos-acquires-finch-to-expand-into-ai-driven-architectural-design/">AEC Magazine</a> · 2026-12-09 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-12</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
+    <b>Palomma Secures $14M for AI-Driven Real Estate Fintech in LatAm</b><br/>
+    Colombian fintech Palomma raised $14 million to scale its AI-driven platform for rental payments and financial services across Latin America, using proprietary payment data to offer credit and guarantees for the real estate sector. The funding will support product development and international expansion into markets like Mexico and Brazil.<br/><br/>
+    <sub>Source: <a href="https://www.ffnews.com/news/palomma-secures-14m-to-revolutionize-latin-american-real-estate-with-ai-driven-fintech">FF News — The Fintech News Network</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-13</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261212" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261213" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
