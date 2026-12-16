@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261215" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261216" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>Generative AI Architecture Market Poised for Rapid Growth to $5.85 Billion by 2029</b><br/>
-    The generative AI market in architecture is projected to surge from $1.48 billion in 2025 to $5.85 billion by 2029. This expansion is fueled by the technology&#x27;s ability to address housing deficits and cut construction costs by bridging the &quot;visualization gap&quot; through instant 3D model generation from text prompts.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAE5nFGBZ0htuzNrsUIXQu4Qyj5i5hgHArVML0F-OSjiFFE-UKYS-D5LqIHR_-jyQjMs3CgfgnWyEUrCFllCo1wozwvqNjddEgZov5kaMiDqtJy0SF3MMaiRuocQHPZBCQUwHIZrYpST2QZR0EESDG2h5OHskWKIEEyT5uC2hWFiI2">BAKO Blog</a> · 2026-10-28 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-15</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
+    <b>Brazil&#x27;s QI Tech Secures $34.8M for AI in Credit Analysis</b><br/>
+    Brazilian fintech QI Tech received R$200 million (~$34.8 million) from BNDES to expand its use of artificial intelligence for credit analysis, fraud prevention, and customer service. This funding aims to enhance its financial infrastructure services provided to over 800 companies, directly impacting the efficiency and security of credit offerings.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ek6H1k5aB4aeg0WF76Q5UJ9qiFHFyRjd8JgatTcTU5neNdEaISoJBcQ9dKYsnRd0wAf4sGsHsLSjDVysY1V2Dzl8NmV93IIYnK0FO4wGq0sSq6UX3BwsqMVLPXRC_ljtBp0f6uMdcrhoaCrg4ENM6YmMehjQ9r3LelntMGJzV6sibtg34Jv2RSWY1HJzmVAtd-Bx5AgI1k7klsuRiUGsgw==">dealroom.co</a> · 2026-12-08 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-16</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261215" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261216" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
