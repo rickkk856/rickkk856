@@ -10,9 +10,9 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <table width="100%">
   <tr><td>
     <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>Brazil&#x27;s QI Tech Secures $34.8M for AI in Credit Analysis</b><br/>
-    Brazilian fintech QI Tech received R$200 million (~$34.8 million) from BNDES to expand its use of artificial intelligence for credit analysis, fraud prevention, and customer service. This funding aims to enhance its financial infrastructure services provided to over 800 companies, directly impacting the efficiency and security of credit offerings.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ek6H1k5aB4aeg0WF76Q5UJ9qiFHFyRjd8JgatTcTU5neNdEaISoJBcQ9dKYsnRd0wAf4sGsHsLSjDVysY1V2Dzl8NmV93IIYnK0FO4wGq0sSq6UX3BwsqMVLPXRC_ljtBp0f6uMdcrhoaCrg4ENM6YmMehjQ9r3LelntMGJzV6sibtg34Jv2RSWY1HJzmVAtd-Bx5AgI1k7klsuRiUGsgw==">dealroom.co</a> · 2026-12-08 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-16</sub>
+    <b>Palomma Secures $14M for AI-Driven Latin American Real Estate Fintech</b><br/>
+    Colombian fintech Palomma secured $14 million in November 2026 to scale its AI-driven real estate financial platform across Latin America. The company leverages proprietary data to offer credit and guarantees, addressing gaps in regional real estate markets, and is considering expansion into Brazil and Mexico.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QGJ0DYjcQuMimCi2lOMtvudCdTG759SVA5fMMTHutle8ZTbSaJPkOoekKyTJJhFmQ7yotDUXdiTdHwcsU1yZqX5Bqp_wmEmVFUzO3y82XYWt0rT_qcDvb_4673TEK9zUXpQSIXhrqm-2zzwGuYaZxtze42V7fvIYahkpCoLlCMb-GfLrBsvbCdmtLzzoPTY39HVlIF0GA9JI">Fintech Futures</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-16</sub>
   </td></tr>
 </table>
 <br/>
