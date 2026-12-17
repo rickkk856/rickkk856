@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261216" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261217" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>Palomma Secures $14M for AI-Driven Latin American Real Estate Fintech</b><br/>
-    Colombian fintech Palomma secured $14 million in November 2026 to scale its AI-driven real estate financial platform across Latin America. The company leverages proprietary data to offer credit and guarantees, addressing gaps in regional real estate markets, and is considering expansion into Brazil and Mexico.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6QGJ0DYjcQuMimCi2lOMtvudCdTG759SVA5fMMTHutle8ZTbSaJPkOoekKyTJJhFmQ7yotDUXdiTdHwcsU1yZqX5Bqp_wmEmVFUzO3y82XYWt0rT_qcDvb_4673TEK9zUXpQSIXhrqm-2zzwGuYaZxtze42V7fvIYahkpCoLlCMb-GfLrBsvbCdmtLzzoPTY39HVlIF0GA9JI">Fintech Futures</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-16</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENERATIVE AI</sub><br/><br/>
+    <b>Generative AI keeps reshaping architecture and real estate</b><br/>
+    From automated valuation to generative design, AI is moving from pilots to production.<br/><br/>
+    <sub>via Static fallback · last good run 2026-12-17</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261216" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261217" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
