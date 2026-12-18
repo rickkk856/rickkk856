@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261217" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261218" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · GENERATIVE AI</sub><br/><br/>
-    <b>Generative AI keeps reshaping architecture and real estate</b><br/>
-    From automated valuation to generative design, AI is moving from pilots to production.<br/><br/>
-    <sub>via Static fallback · last good run 2026-12-17</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
+    <b>Trimble Showcases AI Agents Capable of Full BIM Model Generation</b><br/>
+    Trimble demonstrated AI agents that can autonomously generate complete Building Information Modelling (BIM) models, using CAD tools like Rhinoceros and FreeCAD to move from initial project briefs to technical documentation and final 3D renderings.<br/><br/>
+    <sub>Source: <a href="https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/">Dezeen</a> · 2026-12-17 · via OpenRouter (google/gemma-4-26b-a4b-it:free) · updated 2026-12-18</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261217" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261218" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
