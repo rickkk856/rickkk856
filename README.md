@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261222" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261223" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>Palomma Secures $14M for AI Real Estate Fintech Expansion in LatAm</b><br/>
-    Colombian fintech Palomma secured $14 million to scale its AI-driven real estate financial platform across Latin America. The funding will support product development and expansion into markets like Brazil, leveraging AI for credit and guarantees.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7-N1IvziXPoLBk8EMlwFIa8rY7_ga1Q4MlLVu2ENJ0J2G3aOJc9OeJLCdCtqNrAGe19TiORfJgZxjC9WrVXMXRNJz06q5MXVfpg3B3xqrVJu5TEwfaMzkahowFgRWMRscwJZniMfDW60I92K3-wFAbjpqCyVug3GqG9vI384zlnaS8SoiIP3XwRTiDjfDShkcLoW7ii4WnyGd">Vertex AI Search</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-22</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>US REALTORS® Report 42% Daily/Weekly AI Tool Usage</b><br/>
+    A 2025 survey by the US National Association of REALTORS® found 42% of respondents use AI tools daily or weekly, highlighting significant AI integration in property search and agent workflows. This trend is shifting the industry towards more conversational and personalized property discovery methods.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCoGE9zin6PzYfM4atNz02mi869uRWg_70Aeclft9noPyPY-skXXevJq9ZjhKF2p_gScu_148McIxZgDf6cuSnBHG4sLR1R4vYUJlB2VuuAveeeApbjwXvE6cr-1HHY-uIsyaqDltdTj_jSsdM0eDZ_UlE06Hi1WOXtTEmCDNu">Qobrix</a> · 2026-09-24 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-23</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261222" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261223" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
