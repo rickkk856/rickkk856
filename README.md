@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261223" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261224" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
-    <b>US REALTORS® Report 42% Daily/Weekly AI Tool Usage</b><br/>
-    A 2025 survey by the US National Association of REALTORS® found 42% of respondents use AI tools daily or weekly, highlighting significant AI integration in property search and agent workflows. This trend is shifting the industry towards more conversational and personalized property discovery methods.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCoGE9zin6PzYfM4atNz02mi869uRWg_70Aeclft9noPyPY-skXXevJq9ZjhKF2p_gScu_148McIxZgDf6cuSnBHG4sLR1R4vYUJlB2VuuAveeeApbjwXvE6cr-1HHY-uIsyaqDltdTj_jSsdM0eDZ_UlE06Hi1WOXtTEmCDNu">Qobrix</a> · 2026-09-24 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-23</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
+    <b>AI Transforms Architecture: Architects Shift to Curators of AI-Generated Designs</b><br/>
+    By late 2026, 74% of architectural practices use AI, moving beyond image generation to integrated workflows within BIM platforms. Architects are increasingly acting as critical curators, evaluating and governing AI-generated outcomes rather than solely creating them. AI enhances exploration of design possibilities, allowing architects to focus on judgment, creativity, and decision-making.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFObRr8fNVBWVm-Fkh-blZlzqvC3AcVb-bH6iPDwhNwoqv4btjpL4IzjW7QJc3alWyqUgaTy3Yq5wc1PuFxCawUsVpIJZsgK5C8cQbQUg71h1eu5L_v1qVkyiFrCQFdwoQ59xc8lPpaf_kJojJrGODfCo80v2ii_GU99gLkqVei1stIk03uH9ob1THnx3G-usDZsj4s">am-architects.com</a> · 2026-12-17 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-24</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261223" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261224" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
