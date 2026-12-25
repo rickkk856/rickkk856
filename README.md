@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261224" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261225" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · COMPUTATIONAL DESIGN</sub><br/><br/>
-    <b>AI Transforms Architecture: Architects Shift to Curators of AI-Generated Designs</b><br/>
-    By late 2026, 74% of architectural practices use AI, moving beyond image generation to integrated workflows within BIM platforms. Architects are increasingly acting as critical curators, evaluating and governing AI-generated outcomes rather than solely creating them. AI enhances exploration of design possibilities, allowing architects to focus on judgment, creativity, and decision-making.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFObRr8fNVBWVm-Fkh-blZlzqvC3AcVb-bH6iPDwhNwoqv4btjpL4IzjW7QJc3alWyqUgaTy3Yq5wc1PuFxCawUsVpIJZsgK5C8cQbQUg71h1eu5L_v1qVkyiFrCQFdwoQ59xc8lPpaf_kJojJrGODfCo80v2ii_GU99gLkqVei1stIk03uH9ob1THnx3G-usDZsj4s">am-architects.com</a> · 2026-12-17 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-24</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
+    <b>AI Fintech Palomma Secures $14M for LatAm Real Estate Expansion</b><br/>
+    Colombian fintech Palomma secured $14 million in November 2026 to scale its AI-driven real estate financial platform across Latin America. The funding will support product development and potential expansion into markets like Brazil, aiming to offer credit and guarantees using proprietary payment data.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUwoxT8o6IgHHaJvxu6spAznMTj6beltx2RrH9dVZj5K-opF8PU8yIB_IAGu17QGOVmrQfCO5FWuJisEYrg6PI5UvTTWp8ENnJeHTpnIveXH4rz4LpW1COPnIAm6LQoZk7dvw3bq0YAet87VC4tLfsv0JqjPcz72AYaK6dVDJrbjVwyvZ-nBQXM0VuAyfW0AjI6GoSgJAJNsQlg1jAJNL9UQ==">Palomma Secures $14M For Latin American Real Estate with AI-Driven Fintech</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-25</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261224" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261225" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
