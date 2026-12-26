@@ -5,18 +5,18 @@ Welcome to my GitHub profile. This space is dynamically updated with AI-powered 
 <!-- GENERATED_CONTENT_START -->
 
 <div align="center">
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261225" alt="Generative topographic banner — Ricardo Rodrigues"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/banner.svg?v=20261226" alt="Generative topographic banner — Ricardo Rodrigues"/>
 <br/><br/>
 <table width="100%">
   <tr><td>
-    <sub><b>INSIGHT OF THE DAY</b> · FINTECH &AMP; HOME EQUITY</sub><br/><br/>
-    <b>AI Fintech Palomma Secures $14M for LatAm Real Estate Expansion</b><br/>
-    Colombian fintech Palomma secured $14 million in November 2026 to scale its AI-driven real estate financial platform across Latin America. The funding will support product development and potential expansion into markets like Brazil, aiming to offer credit and guarantees using proprietary payment data.<br/><br/>
-    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUwoxT8o6IgHHaJvxu6spAznMTj6beltx2RrH9dVZj5K-opF8PU8yIB_IAGu17QGOVmrQfCO5FWuJisEYrg6PI5UvTTWp8ENnJeHTpnIveXH4rz4LpW1COPnIAm6LQoZk7dvw3bq0YAet87VC4tLfsv0JqjPcz72AYaK6dVDJrbjVwyvZ-nBQXM0VuAyfW0AjI6GoSgJAJNsQlg1jAJNL9UQ==">Palomma Secures $14M For Latin American Real Estate with AI-Driven Fintech</a> · 2026-11-11 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-25</sub>
+    <sub><b>INSIGHT OF THE DAY</b> · GENAI × REAL ESTATE</sub><br/><br/>
+    <b>Real Estate AI Hype Peaks in 2026; Cautious Phase Ahead</b><br/>
+    The real estate industry&#x27;s enthusiasm for AI peaked in 2026, transitioning into a more mature, cautious phase for 2027. Experts cite Gartner&#x27;s Hype Cycle, suggesting agentic AI is moving past inflated expectations toward practical implementation, with a growing focus on risk management and cybersecurity.<br/><br/>
+    <sub>Source: <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsyvdTzbRzbCtfmn63LdfrW_jly28tP_pt0CuFZnepL1G1aUFQNMENF5GXUuw-gVVTlO0geAa_bUBabOFRx09CbNITi3zReHjg07AN0xnHX6y0fB0L5fv4emLuDnJ91HbG3Kw5WROSXrpNubUzWYSOHNWF">inman.com</a> · 2026-12-23 · via Google Gemini 2.5 Flash-Lite · updated 2026-12-26</sub>
   </td></tr>
 </table>
 <br/>
-<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261225" alt="Career timeline: from architecture to AI engineering"/>
+<img width="100%" src="https://raw.githubusercontent.com/rickkk856/rickkk856/main/assets/timeline.svg?v=20261226" alt="Career timeline: from architecture to AI engineering"/>
 <br/><br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 <table align="center">
